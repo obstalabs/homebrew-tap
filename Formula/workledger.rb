@@ -7,7 +7,7 @@ require "rbconfig"
 class Workledger < Formula
   desc "System of record for AI-assisted work: work orders, claims, evidence, sign-off"
   homepage "https://hiveram.com"
-  version "0.65.6"
+  version "0.66.0"
   license "Proprietary"
 
   host_cpu = RbConfig::CONFIG.fetch("host_cpu", "")
@@ -16,21 +16,21 @@ class Workledger < Formula
 
   if OS.mac?
     if host_arm
-      url "https://github.com/obstalabs/hiveram-dist/releases/download/v0.65.6/workledger_0.65.6_darwin_arm64.tar.gz"
-      sha256 "8fd0acc81fec152c2733ffc8f4f6d0ce64270ec31fc70629222838258f0e29e7"
+      url "https://github.com/obstalabs/hiveram-dist/releases/download/v0.66.0/workledger_0.66.0_darwin_arm64.tar.gz"
+      sha256 "8a66d13e556dee0407ea90076a2f1f4228108525d95f0aca999b5026c172487e"
     elsif host_intel
-      url "https://github.com/obstalabs/hiveram-dist/releases/download/v0.65.6/workledger_0.65.6_darwin_amd64.tar.gz"
-      sha256 "41a447a2da36c659590fa74c0a78dd308f96f26dc731fee0a3f7b0703bf1e88d"
+      url "https://github.com/obstalabs/hiveram-dist/releases/download/v0.66.0/workledger_0.66.0_darwin_amd64.tar.gz"
+      sha256 "ac8481209acbf644b1d691dc66bb62c8aa04c73942b52989fb98a175c9034169"
     else
       raise "unsupported macOS CPU: #{host_cpu}"
     end
   elsif OS.linux?
     if host_arm
-      url "https://github.com/obstalabs/hiveram-dist/releases/download/v0.65.6/workledger_0.65.6_linux_arm64.tar.gz"
-      sha256 "a340aed7b0919ba639d969ebf7aca7d97795075d7287853a9570c8d4d90ed284"
+      url "https://github.com/obstalabs/hiveram-dist/releases/download/v0.66.0/workledger_0.66.0_linux_arm64.tar.gz"
+      sha256 "cffdca37b8cdbd1105b46245f0b184c3c9b21bb61be8c5290257b3d7459f4e27"
     elsif host_intel
-      url "https://github.com/obstalabs/hiveram-dist/releases/download/v0.65.6/workledger_0.65.6_linux_amd64.tar.gz"
-      sha256 "c015725e3b2da2176a6de99c16d86d241f0b2ffea41910b2809d6bf4c5b1ef26"
+      url "https://github.com/obstalabs/hiveram-dist/releases/download/v0.66.0/workledger_0.66.0_linux_amd64.tar.gz"
+      sha256 "e7e1dbd0fa1556d40a01f95e279b57e2ace9d7b824caebe81b4f41fb9e12f9f3"
     else
       raise "unsupported Linux CPU: #{host_cpu}"
     end
