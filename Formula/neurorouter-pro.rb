@@ -7,7 +7,7 @@ require "rbconfig"
 class NeurorouterPro < Formula
   desc "LLM proxy for session continuity and model routing"
   homepage "https://neurorouter.dev"
-  version "0.49.0"
+  version "0.49.1"
   license "Proprietary"
 
   host_cpu = RbConfig::CONFIG.fetch("host_cpu", "")
@@ -16,21 +16,21 @@ class NeurorouterPro < Formula
 
   if OS.mac?
     if host_arm
-      url "https://github.com/obstalabs/neurorouter-pro-dist/releases/download/v0.49.0/neurorouter-pro_0.49.0_darwin_arm64.tar.gz"
-      sha256 "def512131c723f79d0384f2b63ecced0455a12faa588d115d1811f33220a2e6e"
+      url "https://github.com/obstalabs/neurorouter-pro-dist/releases/download/v0.49.1/neurorouter-pro_0.49.1_darwin_arm64.tar.gz"
+      sha256 "d63676a76ba9b1be4e851ceee9257f0582b71b97cdd38fa5868eb73336e8e813"
     elsif host_intel
-      url "https://github.com/obstalabs/neurorouter-pro-dist/releases/download/v0.49.0/neurorouter-pro_0.49.0_darwin_amd64.tar.gz"
-      sha256 "11ed4157f463845a8d2e3e09f17bb5e1fb1d524e4260c113d8404bcded3c4ac8"
+      url "https://github.com/obstalabs/neurorouter-pro-dist/releases/download/v0.49.1/neurorouter-pro_0.49.1_darwin_amd64.tar.gz"
+      sha256 "e301788f32e22cee54e74b02b4b7eec688dbdff037ec3968e5f66147a0e95e4a"
     else
       raise "unsupported macOS CPU: #{host_cpu}"
     end
   elsif OS.linux?
     if host_arm
-      url "https://github.com/obstalabs/neurorouter-pro-dist/releases/download/v0.49.0/neurorouter-pro_0.49.0_linux_arm64.tar.gz"
-      sha256 "563bb865b2e13aa5e305b168a2d9a02c14d0af82a941c5fefb8f6651ecc8badd"
+      url "https://github.com/obstalabs/neurorouter-pro-dist/releases/download/v0.49.1/neurorouter-pro_0.49.1_linux_arm64.tar.gz"
+      sha256 "f5dccceb9f0992467da6fab2e210b09bea90a5a56999138236d29a913163bffb"
     elsif host_intel
-      url "https://github.com/obstalabs/neurorouter-pro-dist/releases/download/v0.49.0/neurorouter-pro_0.49.0_linux_amd64.tar.gz"
-      sha256 "ce75511ee57b547c53fa97995336a8d883bc6e88b1840c49532489354cba5ad3"
+      url "https://github.com/obstalabs/neurorouter-pro-dist/releases/download/v0.49.1/neurorouter-pro_0.49.1_linux_amd64.tar.gz"
+      sha256 "1e62ea31b5f47d0e79905a8d3cf13cc24f463d6ec1a2a2ea450f17f55e3e40ff"
     else
       raise "unsupported Linux CPU: #{host_cpu}"
     end
