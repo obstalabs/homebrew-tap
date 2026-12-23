@@ -8,6 +8,12 @@ those bumps are recorded in git history.
 
 ## [Unreleased]
 
+## 2026-12-23
+
+### Changed
+- `bulwark` formula and cask bumped to 0.13.0 (a stopped or disconnected `bulwark ssh` run stops the remote
+  agent; `launch` starts with its default audit settings; macOS runs verify the gate's signature).
+
 ## 2026-11-20
 
 ### Changed
