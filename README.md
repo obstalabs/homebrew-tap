@@ -7,6 +7,7 @@ Homebrew formulae for Obsta Labs tools.
 ```bash
 brew tap obstalabs/tap
 brew install obstalabs/tap/bulwark
+brew install obstalabs/tap/hivebus
 brew install obstalabs/tap/neurorouter
 brew install obstalabs/tap/neurorouter-pro
 brew install obstalabs/tap/workledger
@@ -17,6 +18,7 @@ brew install obstalabs/tap/workledger
 | Formula | Description |
 |---------|-------------|
 | [bulwark](https://github.com/obstalabs/bulwark) | Kernel-boundary file-read gate for AI agent process trees (Linux and macOS) |
+| [hivebus](https://github.com/obstalabs/hivebus) | Secure threaded coordination bus for agents |
 | [neurorouter](https://github.com/obstalabs/neurorouter) | Community edition of NeuroRouter — context hygiene for AI coding sessions |
 | [neurorouter-pro](https://github.com/obstalabs/neurorouter-pro-dist) | Commercial NeuroRouter Pro binary release |
 | [workledger](https://github.com/obstalabs/hiveram-dist) | Hiveram ledger plane for work orders, claims, release bundles, and WEO attribution |
