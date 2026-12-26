@@ -5,21 +5,21 @@
 class Hivebus < Formula
   desc "Secure threaded coordination bus for agents"
   homepage "https://github.com/obstalabs/hivebus"
-  version "0.3.5"
+  version "0.3.6"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/obstalabs/hivebus/releases/download/v0.3.5/hivebus_0.3.5_darwin_amd64.tar.gz"
-      sha256 "ae3633e302dbd830e291078a980fc0799f588ee3959532e3ca536735d2c10359"
+      url "https://github.com/obstalabs/hivebus/releases/download/v0.3.6/hivebus_0.3.6_darwin_amd64.tar.gz"
+      sha256 "68bda22ddfe94dcaa215f626d361a4ace04eaa763d399beabca135ed474a9a87"
 
       def install
         bin.install "hivebus"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/obstalabs/hivebus/releases/download/v0.3.5/hivebus_0.3.5_darwin_arm64.tar.gz"
-      sha256 "ea2271ea119422dc32fc2ad4e8edd501a15042a7e723229915344744d693b230"
+      url "https://github.com/obstalabs/hivebus/releases/download/v0.3.6/hivebus_0.3.6_darwin_arm64.tar.gz"
+      sha256 "b974ae260cf4e72e1c42dfa7511959ca514be8753af1d0afd96b18a70955bee6"
 
       def install
         bin.install "hivebus"
@@ -29,15 +29,15 @@ class Hivebus < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/obstalabs/hivebus/releases/download/v0.3.5/hivebus_0.3.5_linux_amd64.tar.gz"
-      sha256 "30b33bce525ed633cd9a179ee75dacab5282743eda67cfe7fb9404a7f13019d8"
+      url "https://github.com/obstalabs/hivebus/releases/download/v0.3.6/hivebus_0.3.6_linux_amd64.tar.gz"
+      sha256 "142fa80bf76b3ea2c783a1d80c4d5f6725f3e8eb281268c1b2ee87e8bdb24138"
       def install
         bin.install "hivebus"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/obstalabs/hivebus/releases/download/v0.3.5/hivebus_0.3.5_linux_arm64.tar.gz"
-      sha256 "03947a1a6c923c57d22e9eb0863ad30b8466c7ce0b4ffa2080f8623cb1fd4b11"
+      url "https://github.com/obstalabs/hivebus/releases/download/v0.3.6/hivebus_0.3.6_linux_arm64.tar.gz"
+      sha256 "5dee25a19e2c64abeb7181679507fb53e00ae6fd85b2b039260dbe179f1f832a"
       def install
         bin.install "hivebus"
       end
